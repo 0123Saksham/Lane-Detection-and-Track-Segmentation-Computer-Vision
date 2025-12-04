@@ -4,8 +4,6 @@
 
 This project implements a comprehensive computer vision solution for detecting lane boundaries and track segmentation in images. The implementation uses custom algorithms without relying on high-level OpenCV functions, providing educational insights into the underlying mechanics of image processing and line detection.
 
-**Course**: COL780 / JRL780  
-**Assignment**: Assignment 1
 
 ## Features
 
